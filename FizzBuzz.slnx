@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="FizzBuzz.Console/FizzBuzz.Console.csproj" Id="e84153c8-6c67-4394-8286-d8dd0851d825" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="FizzBuzz.Tests/FizzBuzz.Tests.csproj" Id="12f73369-9fc8-4acc-a4e7-2b67942836eb" />
+  </Folder>
+</Solution>
